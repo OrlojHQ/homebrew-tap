@@ -7,28 +7,28 @@
 class Meridian < Formula
   desc "Self-hosted cloud agents in disposable Docker workspaces"
   homepage "https://github.com/OrlojHQ/meridian"
-  version "0.26.1"
+  version "0.26.2"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/OrlojHQ/meridian/releases/download/v0.26.1/meridian_0.26.1_macOS_arm64.tar.gz"
-      sha256 "10fb49a4623fa9019b9a807de5e99fc279d9f6261cd3a08419e150dac05cb83d"
+      url "https://github.com/OrlojHQ/meridian/releases/download/v0.26.2/meridian_0.26.2_macOS_arm64.tar.gz"
+      sha256 "5bb43dfcf9ff0624121fc48532343826152f986fdae2770a964eb6a553c7f48d"
     end
     on_intel do
-      url "https://github.com/OrlojHQ/meridian/releases/download/v0.26.1/meridian_0.26.1_macOS_amd64.tar.gz"
-      sha256 "6a2919cae1870602fc705ca43113cc44b4aa9d07e67d31524f0e162343254932"
+      url "https://github.com/OrlojHQ/meridian/releases/download/v0.26.2/meridian_0.26.2_macOS_amd64.tar.gz"
+      sha256 "edf35c4060001b31d46446420f0c7c3205068135176527fc290c2643db4b5d35"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/OrlojHQ/meridian/releases/download/v0.26.1/meridian_0.26.1_linux_arm64.tar.gz"
-      sha256 "9d943a30e097ceaf5e1f8bb3b97aa3e74ba17ceeb00b88f7233aa6f145df5047"
+      url "https://github.com/OrlojHQ/meridian/releases/download/v0.26.2/meridian_0.26.2_linux_arm64.tar.gz"
+      sha256 "743703b762cb1d9158d84324f5b73b153cbbb897369d5bb4a5a9f86e60fc181b"
     end
     on_intel do
-      url "https://github.com/OrlojHQ/meridian/releases/download/v0.26.1/meridian_0.26.1_linux_amd64.tar.gz"
-      sha256 "11a1a3976401ee7330d400bd14a92e7ab91a8f05231ab341d7f170e2eab6abc9"
+      url "https://github.com/OrlojHQ/meridian/releases/download/v0.26.2/meridian_0.26.2_linux_amd64.tar.gz"
+      sha256 "651b73e9df68dd42d4ff4e1f88f324f3517632e90f4bad63dcdd8b4e7a1a3555"
     end
   end
 

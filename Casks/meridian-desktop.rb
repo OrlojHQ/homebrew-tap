@@ -5,8 +5,8 @@
 # by scripts/render-homebrew-cask.sh. Do not edit; changes are overwritten on
 # the next release. The CLI formula is separate and is not changed here.
 cask "meridian-desktop" do
-  version "0.28.0"
-  sha256 "ad8d4496769110cf36f0fc3673c54d044df2f99e1aad1da8afb4c202dae22386"
+  version "0.29.0"
+  sha256 "6a1e105f6d51533fc279a6c8e5447ae31d8fdc48d7c43fd68b13be963c5ead29"
 
   url "https://github.com/OrlojHQ/meridian/releases/download/v#{version}/meridian-desktop_#{version}_macOS_universal.dmg"
   name "Meridian"
